@@ -137,3 +137,11 @@ Copyright © 2024–2026 星玖工作室 Ntarstudio. Licensed under MIT.
 ---
 
 <sub>星玖工作室 Ntarstudio · 蜀ICP备2026027050号 · ©2024–2026 Ntarstudio. Licensed under MIT.</sub>
+
+---
+
+## 相关文件
+
+- MIT 许可全文：[`LICENSE`](./LICENSE)
+- 英文版（含项目与外链清单）：[`README_EN.md`](./README_EN.md)
+- 其余语言版本：[`README_JA.md`](./README_JA.md)、[`README_KO.md`](./README_KO.md)、[`README_FR.md`](./README_FR.md)、[`README_ES.md`](./README_ES.md)、[`README_RU.md`](./README_RU.md)、[`README_AR.md`](./README_AR.md)

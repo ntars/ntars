@@ -130,3 +130,10 @@ Text, tables and profile content in this repository are MIT-licensed; the full t
 ---
 
 <sub>Ntarstudio · ICP Filing 蜀ICP备2026027050号 · ©2024–2026 Ntarstudio. Licensed under MIT.</sub>
+---
+
+## Related Files
+
+- MIT licence full text: [`LICENSE`](./LICENSE)
+- Chinese version (authoritative, includes the full project and link tables): [`README.md`](./README.md)
+- Other languages: [`README_JA.md`](./README_JA.md), [`README_KO.md`](./README_KO.md), [`README_FR.md`](./README_FR.md), [`README_ES.md`](./README_ES.md), [`README_RU.md`](./README_RU.md), [`README_AR.md`](./README_AR.md)
