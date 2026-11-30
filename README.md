@@ -10,6 +10,8 @@
 
 **话题标签**（20 个，仅英文）：`github-profile`、`indie-developer`、`portfolio`、`ntarstudio`、`open-source`、`local-first`、`privacy`、`rust`、`tauri`、`flutter`、`typescript`、`programming-language`、`simulation`、`desktop-app`、`self-hosted`、`webusb`、`chengdu`、`chinese`、`developer`、`mit-license`
 
+> **章节结构的显式裁剪**：本仓库是 GitHub Profile 仓库，不含代码、不含依赖、不产出制品，按 [Gitrule-skill《README分类适配指南》](https://github.com/ntars/Gitrule-skill/blob/main/locales/zh-CN/README分类适配指南.md) 第 6 节「资源合集」类型处理：**不套用 20 章项目首页结构**（无安装、无快速开始、无配置、无 API、无性能、无兼容性矩阵可写）。本页保留的是该类型要求的「目录分类与导航」与「贡献指南入口」，其余交付物（LICENSE / NOTICE / CONTRIBUTING / SECURITY / CODE_OF_CONDUCT）齐备。这是显式裁剪，不是遗漏。
+
 | | |
 | --- | --- |
 | 中文名 | 白玖玄 |
@@ -143,5 +145,9 @@ Copyright © 2024–2026 星玖工作室 Ntarstudio. Licensed under MIT.
 ## 相关文件
 
 - MIT 许可全文：[`LICENSE`](./LICENSE)
+- 第三方内容边界与商标声明：[`NOTICE`](./NOTICE)
+- 参与方式与提交规范：[`CONTRIBUTING.md`](./CONTRIBUTING.md)
+- 漏洞与内容纠错上报：[`SECURITY.md`](./SECURITY.md)
+- 社区行为规范：[`CODE_OF_CONDUCT.md`](./CODE_OF_CONDUCT.md)
 - 英文版（含项目与外链清单）：[`README_EN.md`](./README_EN.md)
 - 其余语言版本：[`README_JA.md`](./README_JA.md)、[`README_KO.md`](./README_KO.md)、[`README_FR.md`](./README_FR.md)、[`README_ES.md`](./README_ES.md)、[`README_RU.md`](./README_RU.md)、[`README_AR.md`](./README_AR.md)

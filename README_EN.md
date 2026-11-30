@@ -6,6 +6,12 @@
 
 Independent developer, founder of Ntarstudio. Building software that is local-first, data-sovereign, and auditable.
 
+**Repository description**: `白玖玄 ntars：星玖工作室主页，十五个开源项目的索引、状态与技术栈 | Bai Jiuxuan (ntars): the Ntarstudio profile and an index of fifteen open-source projects.`
+
+**Topics** (20, English only): `github-profile`, `indie-developer`, `portfolio`, `ntarstudio`, `open-source`, `local-first`, `privacy`, `rust`, `tauri`, `flutter`, `typescript`, `programming-language`, `simulation`, `desktop-app`, `self-hosted`, `webusb`, `chengdu`, `chinese`, `developer`, `mit-license`
+
+> **Explicit section-scope trimming**: this is a GitHub profile repository — no code, no dependencies, no build artefacts. Per section 6 ("resource collection") of [Gitrule-skill's README adaptation guide](https://github.com/ntars/Gitrule-skill/blob/main/locales/en-US/readme-category-adaptation-guide.md), the 20-chapter project README structure **does not apply** (there is no install, quick start, configuration, API, performance or compatibility matrix to document). What this page keeps is what that type requires: a categorised directory with navigation, and pointers to the contribution guide. All other deliverables (LICENSE / NOTICE / CONTRIBUTING / SECURITY / CODE_OF_CONDUCT) are present. This is a declared trim, not an omission.
+
 | | |
 | --- | --- |
 | Chinese name | 白玖玄 (Bai Jiuxuan) |
@@ -135,5 +141,9 @@ Text, tables and profile content in this repository are MIT-licensed; the full t
 ## Related Files
 
 - MIT licence full text: [`LICENSE`](./LICENSE)
+- Third-party content boundaries and trademark notice: [`NOTICE`](./NOTICE)
+- How to contribute: [`CONTRIBUTING.md`](./CONTRIBUTING.md)
+- Vulnerability and content-error reporting: [`SECURITY.md`](./SECURITY.md)
+- Community code of conduct: [`CODE_OF_CONDUCT.md`](./CODE_OF_CONDUCT.md)
 - Chinese version (authoritative, includes the full project and link tables): [`README.md`](./README.md)
 - Other languages: [`README_JA.md`](./README_JA.md), [`README_KO.md`](./README_KO.md), [`README_FR.md`](./README_FR.md), [`README_ES.md`](./README_ES.md), [`README_RU.md`](./README_RU.md), [`README_AR.md`](./README_AR.md)
