@@ -31,9 +31,9 @@ Three featured projects, sorted by Latin name in a single A–Z order rather tha
 
 | Project | What it is | Stack | Status | License | Entry |
 | --- | --- | --- | --- | --- | --- |
-| **[Ondra](https://github.com/ntars/Ondra)** | Lets the AI become anyone you want to see: long-term companionship with accumulated emotion, memory and context, all data staying on your machine | Flutter · Cordis 4.1.0 · dsh | Stable `1.0.3` (tag `1.0.3`) | MIT | [ai.ntars.cn](https://ai.ntars.cn/) |
-| **[Serica](https://github.com/ntars/Serica)** | A Chinese-first general-purpose language and multi-source compilation hub: a three-layer IR emitting to LLVM IR, Rust, C and Go; a frozen 115-entry vocabulary; all three self-hosting criteria met at M9 | Go (seed) · three-layer IR · four targets | `1.0.0` (M9) | MIT | [repository](https://github.com/ntars/Serica) |
-| **[Xael](https://github.com/ntars/Xael)** | Traditional Chinese calendrics and mantic literature as a visual tool: 22 functions computed from scratch locally, no lookup tables, no network | JavaScript (zero dependencies) | 1.1.0 released | MIT | [x.ntars.cn](https://x.ntars.cn/) |
+| **[Ondra](https://github.com/ntars/ondra)** | Lets the AI become anyone you want to see: long-term companionship with accumulated emotion, memory and context, all data staying on your machine | Flutter · Cordis 4.1.0 · dsh | Stable `1.0.3` (tag `1.0.3`) | MIT | [ai.ntars.cn](https://ai.ntars.cn/) |
+| **[Serica](https://github.com/ntars/serica)** | A Chinese-first general-purpose language and multi-source compilation hub: a three-layer IR emitting to LLVM IR, Rust, C and Go; a frozen 115-entry vocabulary; all three self-hosting criteria met at M9 | Go (seed) · three-layer IR · four targets | `1.0.0` (M9) | MIT | [repository](https://github.com/ntars/serica) |
+| **[Xael](https://github.com/ntars/xael)** | Traditional Chinese calendrics and mantic literature as a visual tool: 22 functions computed from scratch locally, no lookup tables, no network | JavaScript (zero dependencies) | 1.1.0 released | MIT | [x.ntars.cn](https://x.ntars.cn/) |
 **Three featured projects plus SkySpan, Ntarstudio and this profile repository make six GitHub repositories. Six project cards on the official site.** The three lists (site cards, this page, each project README) stay identical; a change in one is reflected in the others.
 
 Other public repositories:

@@ -31,9 +31,9 @@
 
 | 项目 | 是什么 | 技术 | 状态 | 许可 | 入口 |
 | --- | --- | --- | --- | --- | --- |
-| **[空谷 Ondra](https://github.com/ntars/Ondra)** | 让 AI 变成你想见的任何人：长期陪伴，情绪、记忆与上下文可累积，数据只留本机 | Flutter · Cordis 4.1.0 · dsh | 正式版 `1.0.3`（tag `1.0.3`） | MIT | [ai.ntars.cn](https://ai.ntars.cn/) |
-| **[行简 Serica](https://github.com/ntars/Serica)** | 全中文通用编程语言，同时是多源编译枢纽：三层 IR 发射到 LLVM IR、Rust、C 与 Go 四类目标，词表封版 115 条目，M9 自举三判据达标 | Go（种子）· 三层 IR · 四目标发射 | `1.0.0`（M9） | MIT | [仓库](https://github.com/ntars/Serica) |
-| **[玄玖灵犀 Xael](https://github.com/ntars/Xael)** | 中国传统历法与术数文献的可视化工具：22 项功能本机从零推算，不查表、不联网 | JavaScript（零依赖） | 1.1.0 已上线 | MIT | [x.ntars.cn](https://x.ntars.cn/) |
+| **[空谷 Ondra](https://github.com/ntars/ondra)** | 让 AI 变成你想见的任何人：长期陪伴，情绪、记忆与上下文可累积，数据只留本机 | Flutter · Cordis 4.1.0 · dsh | 正式版 `1.0.3`（tag `1.0.3`） | MIT | [ai.ntars.cn](https://ai.ntars.cn/) |
+| **[行简 Serica](https://github.com/ntars/serica)** | 全中文通用编程语言，同时是多源编译枢纽：三层 IR 发射到 LLVM IR、Rust、C 与 Go 四类目标，词表封版 115 条目，M9 自举三判据达标 | Go（种子）· 三层 IR · 四目标发射 | `1.0.0`（M9） | MIT | [仓库](https://github.com/ntars/serica) |
+| **[玄玖灵犀 Xael](https://github.com/ntars/xael)** | 中国传统历法与术数文献的可视化工具：22 项功能本机从零推算，不查表、不联网 | JavaScript（零依赖） | 1.1.0 已上线 | MIT | [x.ntars.cn](https://x.ntars.cn/) |
 
 **三个重点项目 + SkySpan、Ntarstudio 与本主页仓库 = 六个 GitHub 仓库。** 官网首页的六张作品卡片、本页与各项目 README 三处清单口径一致，任一处变更都会同步其余两处；新增项目按拉丁字母插入对应位置，不追加到表尾。
 
