@@ -34,13 +34,13 @@ Three featured projects, sorted by Latin name in a single A–Z order rather tha
 | **[Ondra](https://github.com/ntars/Ondra)** | Lets the AI become anyone you want to see: long-term companionship with accumulated emotion, memory and context, all data staying on your machine | Flutter · Cordis 4.1.0 · dsh | Stable `1.0.3` (tag `1.0.3`) | MIT | [ai.ntars.cn](https://ai.ntars.cn/) |
 | **[Serica](https://github.com/ntars/Serica)** | A Chinese-first general-purpose language and multi-source compilation hub: a three-layer IR emitting to LLVM IR, Rust, C and Go; a frozen 115-entry vocabulary; all three self-hosting criteria met at M9 | Go (seed) · three-layer IR · four targets | `1.0.0` (M9) | MIT | [repository](https://github.com/ntars/Serica) |
 | **[Xael](https://github.com/ntars/Xael)** | Traditional Chinese calendrics and mantic literature as a visual tool: 22 functions computed from scratch locally, no lookup tables, no network | JavaScript (zero dependencies) | 1.1.0 released | MIT | [x.ntars.cn](https://x.ntars.cn/) |
-**Three featured projects plus Solar-System, Webroit, Apex and this profile repository make seven GitHub repositories. Six project cards on the official site.** The three lists (site cards, this page, each project README) stay identical; a change in one is reflected in the others.
+**Three featured projects plus SkySpan, Webroit, Apex and this profile repository make seven GitHub repositories. Six project cards on the official site.** The three lists (site cards, this page, each project README) stay identical; a change in one is reflected in the others.
 
 Other public repositories:
 
 | Project | What it is | Stack | Status | License | Entry |
 | --- | --- | --- | --- | --- | --- |
-| **[Solar-System](https://github.com/ntars/Solar-System)** | A solar-system visualization built to test AI coding capability; not an astronomy lookup tool | Three.js · WebGL · Vite | `1.7.1` | MIT | [demo](https://ntars.github.io/Solar-System/) |
+| **[SkySpan](https://github.com/ntars/skyspan)** | A solar-system visualization built to test AI coding capability; not an astronomy lookup tool | Three.js · WebGL · Vite | released | MIT | [demo](https://ntars.github.io/skyspan/) |
 | **[Webroit](https://github.com/ntars/Webroit)** | An in-browser ADB toolkit for Android devices, with no backend | TypeScript · WebUSB · PWA | `1.0.0` | MIT | [adb.ntars.cn](https://adb.ntars.cn/) |
 | **[Apex](https://github.com/ntars/Apex)** | The Ntarstudio homepage: a desktop-style interface and project index | HTML · CSS · TypeScript | `2.0` live | MIT | [www.ntars.cn](https://www.ntars.cn/) |
 
@@ -59,7 +59,7 @@ This page and the official site share one project list, with a division of labou
 
 - The site header and footer both point to this repository and this page;
 - This page's "entry" fields point to <https://www.ntars.cn/> and to each project's own site;
-- The two live products have their own sites (`ai.ntars.cn`, `x.ntars.cn`), and Solar-System has a GitHub Pages demo; this page and Apex link straight to them and do not duplicate their content.
+- The two live products have their own sites (`ai.ntars.cn`, `x.ntars.cn`), and SkySpan has a GitHub Pages demo; this page and Apex link straight to them and do not duplicate their content.
 
 **Three rules that keep the wording identical**:
 
