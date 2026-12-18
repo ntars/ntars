@@ -88,4 +88,4 @@ subject 用祈使句，一行说清做了什么；需要解释原因时空一行
 
 - 安全漏洞上报渠道：[`SECURITY.md`](./SECURITY.md)
 - 本仓库无第三方代码依赖；`THIRD-PARTY.md` 声明的是内容构成、商标与引用边界，详见 [`THIRD-PARTY.md`](./THIRD-PARTY.md)
-- 项目定位与实测数据：[`README.md`](./README.md)、[`README_EN.md`](./README_EN.md)
+- 项目定位与实测数据：[`README.md`](./README.md)、[`README.zh-CN.md`](./README.zh-CN.md)
