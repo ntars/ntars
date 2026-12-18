@@ -6,9 +6,9 @@
 
 独立开发者，星玖工作室（Ntarstudio）创始人。做本地优先、数据自主、结论可复核的软件。
 
-**仓库描述**：`白玖玄 ntars：星玖工作室主页与项目索引。| Bai Jiuxuan (ntars): the Ntarstudio profile and project index.`
+**仓库描述**：`白玖玄（Ntars Grain）的个人自述。| Personal statement of Bai Jiuxuan (Ntars Grain).`
 
-**话题标签**（20 个，仅英文）：`github-profile`、`indie-developer`、`portfolio`、`ntarstudio`、`open-source`、`local-first`、`privacy`、`rust`、`tauri`、`flutter`、`typescript`、`programming-language`、`simulation`、`desktop-app`、`self-hosted`、`webusb`、`chengdu`、`chinese`、`developer`、`mit-license`
+**话题标签**（20 个，仅英文）：`github-profile`、`personal-profile`、`profile-readme`、`about-me`、`self-introduction`、`personal-statement`、`indie-developer`、`developer`、`founder`、`ntars`、`bai-jiuxuan`、`ntarstudio`、`open-source`、`local-first`、`privacy-first`、`chinese-developer`、`chengdu`、`portfolio`、`mit-license`、`readme`
 
 > **章节结构的显式裁剪**：本仓库是 GitHub Profile 仓库，不含代码、不含依赖、不产出制品，按《README 分类适配指南》第 6 节「资源合集」类型处理：**不套用 20 章项目首页结构**（无安装、无快速开始、无配置、无 API、无性能、无兼容性矩阵可写）。本页保留的是该类型要求的「目录分类与导航」与「贡献指南入口」，其余交付物（LICENSE / NOTICE / CONTRIBUTING / SECURITY / CODE_OF_CONDUCT）齐备。这是显式裁剪，不是遗漏。
 

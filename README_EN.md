@@ -6,9 +6,9 @@
 
 Independent developer, founder of Ntarstudio. Building software that is local-first, data-sovereign, and auditable.
 
-**Repository description**: `白玖玄 ntars：星玖工作室主页与项目索引。| Bai Jiuxuan (ntars): the Ntarstudio profile and project index.`
+**Repository description**: `白玖玄（Ntars Grain）的个人自述。| Personal statement of Bai Jiuxuan (Ntars Grain).`
 
-**Topics** (20, English only): `github-profile`, `indie-developer`, `portfolio`, `ntarstudio`, `open-source`, `local-first`, `privacy`, `rust`, `tauri`, `flutter`, `typescript`, `programming-language`, `simulation`, `desktop-app`, `self-hosted`, `webusb`, `chengdu`, `chinese`, `developer`, `mit-license`
+**Topics** (20, English only): `github-profile`, `personal-profile`, `profile-readme`, `about-me`, `self-introduction`, `personal-statement`, `indie-developer`, `developer`, `founder`, `ntars`, `bai-jiuxuan`, `ntarstudio`, `open-source`, `local-first`, `privacy-first`, `chinese-developer`, `chengdu`, `portfolio`, `mit-license`, `readme`
 
 > **Explicit section-scope trimming**: this is a GitHub profile repository — no code, no dependencies, no build artefacts. Per section 6 ("resource collection") of the README category adaptation guide, the 20-chapter project README structure **does not apply** (there is no install, quick start, configuration, API, performance or compatibility matrix to document). What this page keeps is what that type requires: a categorised directory with navigation, and pointers to the contribution guide. All other deliverables (LICENSE / NOTICE / CONTRIBUTING / SECURITY / CODE_OF_CONDUCT) are present. This is a declared trim, not an omission.
 
