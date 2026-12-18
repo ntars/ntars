@@ -34,15 +34,15 @@ Three featured projects, sorted by Latin name in a single A–Z order rather tha
 | **[Ondra](https://github.com/ntars/Ondra)** | Lets the AI become anyone you want to see: long-term companionship with accumulated emotion, memory and context, all data staying on your machine | Flutter · Cordis 4.1.0 · dsh | Stable `1.0.3` (tag `1.0.3`) | MIT | [ai.ntars.cn](https://ai.ntars.cn/) |
 | **[Serica](https://github.com/ntars/Serica)** | A Chinese-first general-purpose language and multi-source compilation hub: a three-layer IR emitting to LLVM IR, Rust, C and Go; a frozen 115-entry vocabulary; all three self-hosting criteria met at M9 | Go (seed) · three-layer IR · four targets | `1.0.0` (M9) | MIT | [repository](https://github.com/ntars/Serica) |
 | **[Xael](https://github.com/ntars/Xael)** | Traditional Chinese calendrics and mantic literature as a visual tool: 22 functions computed from scratch locally, no lookup tables, no network | JavaScript (zero dependencies) | 1.1.0 released | MIT | [x.ntars.cn](https://x.ntars.cn/) |
-**Three featured projects plus SkySpan, Webroit, Apex and this profile repository make seven GitHub repositories. Six project cards on the official site.** The three lists (site cards, this page, each project README) stay identical; a change in one is reflected in the others.
+**Three featured projects plus SkySpan, Plugdroid, Apex and this profile repository make seven GitHub repositories. Six project cards on the official site.** The three lists (site cards, this page, each project README) stay identical; a change in one is reflected in the others.
 
 Other public repositories:
 
 | Project | What it is | Stack | Status | License | Entry |
 | --- | --- | --- | --- | --- | --- |
-| **[SkySpan](https://github.com/ntars/skyspan)** | A solar-system visualization built to test AI coding capability; not an astronomy lookup tool | Three.js · WebGL · Vite | released | MIT | [demo](https://ntars.github.io/skyspan/) |
-| **[Webroit](https://github.com/ntars/Webroit)** | An in-browser ADB toolkit for Android devices, with no backend | TypeScript · WebUSB · PWA | `1.0.0` | MIT | [adb.ntars.cn](https://adb.ntars.cn/) |
 | **[Apex](https://github.com/ntars/Apex)** | The Ntarstudio homepage: a desktop-style interface and project index | HTML · CSS · TypeScript | `2.0` live | MIT | [www.ntars.cn](https://www.ntars.cn/) |
+| **[Plugdroid](https://github.com/ntars/plugdroid)** | An in-browser ADB toolkit for Android devices, with no backend | TypeScript · WebUSB · PWA | `1.0.0` | MIT | [demo](https://ntars.github.io/plugdroid/) |
+| **[SkySpan](https://github.com/ntars/skyspan)** | A solar-system visualization built to test AI coding capability; not an astronomy lookup tool | Three.js · WebGL · Vite | released | MIT | [demo](https://ntars.github.io/skyspan/) |
 
 **Status wording is strictly separated**: released, beta, available, buildable MVP, early development, skeleton stage, research prototype and design stage are never mixed, and nothing planned is described as built. New projects are inserted in A–Z position, never appended to the end.
 
