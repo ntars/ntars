@@ -6,7 +6,7 @@
 
 独立开发者，星玖工作室（Ntarstudio）创始人。做本地优先、数据自主、结论可复核的软件。
 
-**仓库描述**：`白玖玄 ntars：星玖工作室主页，重点项目索引、状态与技术栈 | Bai Jiuxuan (ntars): the Ntarstudio profile and an index of featured open-source projects.`
+**仓库描述**：`白玖玄 ntars：星玖工作室主页与项目索引。| Bai Jiuxuan (ntars): the Ntarstudio profile and project index.`
 
 **话题标签**（20 个，仅英文）：`github-profile`、`indie-developer`、`portfolio`、`ntarstudio`、`open-source`、`local-first`、`privacy`、`rust`、`tauri`、`flutter`、`typescript`、`programming-language`、`simulation`、`desktop-app`、`self-hosted`、`webusb`、`chengdu`、`chinese`、`developer`、`mit-license`
 
