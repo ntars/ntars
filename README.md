@@ -35,14 +35,13 @@
 | **[行简 Serica](https://github.com/ntars/Serica)** | 全中文通用编程语言，同时是多源编译枢纽：三层 IR 发射到 LLVM IR、Rust、C 与 Go 四类目标，词表封版 115 条目，M9 自举三判据达标 | Go（种子）· 三层 IR · 四目标发射 | `1.0.0`（M9） | MIT | [仓库](https://github.com/ntars/Serica) |
 | **[玄玖灵犀 Xael](https://github.com/ntars/Xael)** | 中国传统历法与术数文献的可视化工具：22 项功能本机从零推算，不查表、不联网 | JavaScript（零依赖） | 1.1.0 已上线 | MIT | [x.ntars.cn](https://x.ntars.cn/) |
 
-**三个重点项目 + SkySpan、Plugdroid、Apex 与本主页仓库 = 七个 GitHub 仓库。** 官网首页的六张作品卡片、本页与各项目 README 三处清单口径一致，任一处变更都会同步其余两处；新增项目按拉丁字母插入对应位置，不追加到表尾。
+**三个重点项目 + SkySpan、Apex 与本主页仓库 = 六个 GitHub 仓库。** 官网首页的六张作品卡片、本页与各项目 README 三处清单口径一致，任一处变更都会同步其余两处；新增项目按拉丁字母插入对应位置，不追加到表尾。
 
 其余公开仓库：
 
 | 项目 | 是什么 | 技术 | 状态 | 许可 | 入口 |
 | --- | --- | --- | --- | --- | --- |
 | **[Apex](https://github.com/ntars/Apex)** | 星玖工作室官网首页：桌面式界面与项目总索引 | HTML · CSS · TypeScript | `2.0` 在线 | MIT | [www.ntars.cn](https://www.ntars.cn/) |
-| **[Plugdroid](https://github.com/ntars/plugdroid)** | 在浏览器里直接对 Android 设备执行 ADB 操作的玩机工具箱，零后端 | TypeScript · WebUSB · PWA | `1.0.0` | MIT | [演示站](https://ntars.github.io/plugdroid/) |
 | **[SkySpan](https://github.com/ntars/skyspan)** | 以真实天体数据检验 AI 代码能力的太阳系可视化工程，非天文查阅工具 | Three.js · WebGL · Vite | 已上线 | MIT | [演示站](https://ntars.github.io/skyspan/) |
 
 **状态口径严格区分**：已上线、内测、可用、可构建 MVP、早期开发、骨架阶段、研究原型、设计阶段八种状态不混用，不把规划说成已实现。

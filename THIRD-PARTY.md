@@ -12,7 +12,7 @@
 | 类别 | 内容 | 权利状态 |
 |---|---|---|
 | 原创文字 | 全部 Markdown 正文、表格、项目描述 | 星玖工作室 Ntarstudio，MIT |
-| 项目名称 | Apex、ntars、Ondra、Plugdroid、Serica、SkySpan、Xael | 本项目自有命名，名称本身不受版权保护 |
+| 项目名称 | Apex、ntars、Ondra、Serica、SkySpan、Xael | 本项目自有命名，名称本身不受版权保护 |
 | 平台徽章 | shields.io 动态徽章图片 | 由 shields.io 按其条款提供，本仓库仅以 URL 引用，不分发其代码 |
 | 站外链接 | 各项目站点、GitHub、社交平台 | 内容与权利归各自所有者 |
 
