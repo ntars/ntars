@@ -6,7 +6,7 @@
 
 Independent developer, founder of Ntarstudio. Building software that is local-first, data-sovereign, and auditable.
 
-**Repository description**: `白玖玄（Ntars Grain）的个人自述。| Personal statement of Bai Jiuxuan (Ntars Grain).`
+**Repository description**: `Personal statement of Bai Jiuxuan (Ntars Grain). | 白玖玄（Ntars Grain）的个人自述。`
 
 **Topics** (20, English only): `github-profile`, `personal-profile`, `profile-readme`, `about-me`, `self-introduction`, `personal-statement`, `indie-developer`, `developer`, `founder`, `ntars`, `bai-jiuxuan`, `ntarstudio`, `open-source`, `local-first`, `privacy-first`, `chinese-developer`, `chengdu`, `portfolio`, `mit-license`, `readme`
 

@@ -6,7 +6,7 @@
 
 独立开发者，星玖工作室（Ntarstudio）创始人。做本地优先、数据自主、结论可复核的软件。
 
-**仓库描述**：`白玖玄（Ntars Grain）的个人自述。| Personal statement of Bai Jiuxuan (Ntars Grain).`
+**仓库描述**：`Personal statement of Bai Jiuxuan (Ntars Grain). | 白玖玄（Ntars Grain）的个人自述。`
 
 **话题标签**（20 个，仅英文）：`github-profile`、`personal-profile`、`profile-readme`、`about-me`、`self-introduction`、`personal-statement`、`indie-developer`、`developer`、`founder`、`ntars`、`bai-jiuxuan`、`ntarstudio`、`open-source`、`local-first`、`privacy-first`、`chinese-developer`、`chengdu`、`portfolio`、`mit-license`、`readme`
 
