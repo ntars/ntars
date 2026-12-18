@@ -35,14 +35,9 @@ Three featured projects, sorted by Latin name in a single A–Z order rather tha
 | **[Serica](https://github.com/ntars/serica)** | A Chinese-first general-purpose language and multi-source compilation hub: a three-layer IR emitting to LLVM IR, Rust, C and Go; a frozen 115-entry vocabulary; all three self-hosting criteria met at M9 | Go (seed) · three-layer IR · four targets | `1.0.0` (M9) | MIT | [repository](https://github.com/ntars/serica) |
 | **[Xael](https://github.com/ntars/xael)** | Traditional Chinese calendrics and mantic literature as a visual tool: 33 runnable algorithms (19 substantive) computed from scratch locally, no lookup tables, no network | JavaScript (zero dependencies) | 1.1.0 released | MIT | [x.ntars.cn](https://x.ntars.cn/) |
 
-**Three featured projects plus SkySpan, Ntarstudio and this profile repository make six GitHub repositories. Three project cards on the official site.** The three lists (site cards, this page, each project README) stay identical; a change in one is reflected in the others.
+**Three project cards on the official site.** The three lists (site cards, this page, each project README) stay identical; a change in one is reflected in the others.
 
-Other public repositories:
-
-| Project | What it is | Stack | Status | License | Entry |
-| --- | --- | --- | --- | --- | --- |
-| **[Ntarstudio](https://github.com/ntars/ntarstudio)** | The Ntarstudio homepage: a desktop-style interface and project index | HTML · CSS · TypeScript | `2.0` live | MIT | [www.ntars.cn](https://www.ntars.cn/) |
-| **[SkySpan](https://github.com/ntars/skyspan)** | A solar-system visualization built to test AI coding capability; not an astronomy lookup tool | Three.js · WebGL · Vite | released | MIT | [demo](https://ntars.github.io/skyspan/) |
+Other public repositories: <https://github.com/ntars?tab=repositories>
 
 **Status wording is strictly separated**: released, beta, available, buildable MVP, early development, skeleton stage, research prototype and design stage are never mixed, and nothing planned is described as built. New projects are inserted in A–Z position, never appended to the end.
 
@@ -59,12 +54,12 @@ This page and the official site share one project list, with a division of labou
 
 - The site header and footer both point to this repository and this page;
 - This page's "entry" fields point to <https://www.ntars.cn/> and to each project's own site;
-- The two live products have their own sites (`ai.ntars.cn`, `x.ntars.cn`), and SkySpan has a GitHub Pages demo; this page and Ntarstudio link straight to them and do not duplicate their content.
+- The two live products have their own sites (`ai.ntars.cn`, `x.ntars.cn`); this page links straight to them and does not duplicate their content.
 
 **Three rules that keep the wording identical**:
 
 1. **Planned projects still get a card, with the status stated** — the card says "Planned", so a visitor knows before clicking that there is nothing to download; hiding it invites the opposite reading;
-2. **A status change is updated in three places at once** — this page, Ntarstudio's `taycho/src/content/projects.ts` project list and the project's own README;
+2. **A status change is updated in three places at once** — this page, the official site's project list and the project's own README;
 3. **A retired project never reappears in any form** — not on this page, not on the site, not in keywords or structured data.
 
 ---

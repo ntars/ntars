@@ -35,14 +35,9 @@
 | **[行简 Serica](https://github.com/ntars/serica)** | 全中文通用编程语言，同时是多源编译枢纽：三层 IR 发射到 LLVM IR、Rust、C 与 Go 四类目标，词表封版 115 条目，M9 自举三判据达标 | Go（种子）· 三层 IR · 四目标发射 | `1.0.0`（M9） | MIT | [仓库](https://github.com/ntars/serica) |
 | **[玄玖灵犀 Xael](https://github.com/ntars/xael)** | 中国传统历法与术数文献的可视化工具：33 项可运行算法（19 条实质算法）本机从零推算，不查表、不联网 | JavaScript（零依赖） | 1.1.0 已上线 | MIT | [x.ntars.cn](https://x.ntars.cn/) |
 
-**三个重点项目 + SkySpan、Ntarstudio 与本主页仓库 = 六个 GitHub 仓库。** 官网首页的三张作品卡片、本页与各项目 README 三处清单口径一致，任一处变更都会同步其余两处；新增项目按拉丁字母插入对应位置，不追加到表尾。
+官网首页的三张作品卡片、本页与各项目 README 三处清单口径一致，任一处变更都会同步其余两处；新增项目按拉丁字母插入对应位置，不追加到表尾。
 
-其余公开仓库：
-
-| 项目 | 是什么 | 技术 | 状态 | 许可 | 入口 |
-| --- | --- | --- | --- | --- | --- |
-| **[Ntarstudio](https://github.com/ntars/ntarstudio)** | 星玖工作室官网首页：桌面式界面与项目总索引 | HTML · CSS · TypeScript | `2.0` 在线 | MIT | [www.ntars.cn](https://www.ntars.cn/) |
-| **[SkySpan](https://github.com/ntars/skyspan)** | 以真实天体数据检验 AI 代码能力的太阳系可视化工程，非天文查阅工具 | Three.js · WebGL · Vite | 已上线 | MIT | [演示站](https://ntars.github.io/skyspan/) |
+其他公开仓库：<https://github.com/ntars?tab=repositories>
 
 **状态口径严格区分**：已上线、内测、可用、可构建 MVP、早期开发、骨架阶段、研究原型、设计阶段八种状态不混用，不把规划说成已实现。
 
@@ -61,12 +56,12 @@
 
 - 官网顶部与页脚均指向本仓库与本页；
 - 本页的「官网」字段指向 <https://www.ntars.cn/>，项目卡片指向各项目独立站点；
-- 两个已上线项目各有独立官网（`ai.ntars.cn`、`x.ntars.cn`），SkySpan 有 GitHub Pages 演示站，本页与 Ntarstudio 均直连该地址，不重复建设内容。
+- 两个已上线项目各有独立官网（`ai.ntars.cn`、`x.ntars.cn`），本页直连该地址，不重复建设内容。
 
 **口径一致的三条纪律**：
 
 1. **未发布项目也进官网卡片，但必须标注状态**——卡片上写明「骨架阶段」「设计阶段」等，访客点进去前就知道没有可下载内容；藏着不展示反而更容易被误读为「已经能做」；
-2. **状态变化三处同改**——项目上线、下线或换域名时，本页、Ntarstudio 的 `taycho/src/content/projects.ts` 项目清单、项目自身的 README 必须同时更新；
+2. **状态变化三处同改**——项目上线、下线或换域名时，本页、官网的项目清单、项目自身的 README 必须同时更新；
 3. **已下线项目不得以任何形式回流**——不出现在本页、官网页面、关键词或结构化数据里。
 
 ---
@@ -119,7 +114,7 @@ Xael 内核纯 JavaScript，不引入任何 npm 包（Vite 只用于打包外壳
 | 哔哩哔哩 | [space.bilibili.com/499925438](https://space.bilibili.com/499925438) |
 | 爱发电 | <https://ifdian.net/a/ntars/> |
 
-项目问题请走对应仓库的 Issues；合作与授权走邮箱，主题带上项目名（如 `[Ondra]`）。**只想看有哪些项目，直接去官网 <https://www.ntars.cn/>**，那里的卡片与上面两张表同源。
+项目问题请走对应仓库的 Issues；合作与授权走邮箱，主题带上项目名（如 `[Ondra]`）。**只想看有哪些项目，直接去官网 <https://www.ntars.cn/>**，那里的卡片与上表同源。
 
 ---
 
