@@ -6,18 +6,18 @@
 
 独立开发者，星玖工作室（Ntarstudio）创始人。做本地优先、数据自主、结论可复核的软件。
 
-**仓库描述**：`白玖玄 ntars：星玖工作室主页，三个开源项目的索引、状态与技术栈 | Bai Jiuxuan (ntars): the Ntarstudio profile and an index of three open-source projects.`
+**仓库描述**：`白玖玄 ntars：星玖工作室主页，重点项目索引、状态与技术栈 | Bai Jiuxuan (ntars): the Ntarstudio profile and an index of featured open-source projects.`
 
 **话题标签**（20 个，仅英文）：`github-profile`、`indie-developer`、`portfolio`、`ntarstudio`、`open-source`、`local-first`、`privacy`、`rust`、`tauri`、`flutter`、`typescript`、`programming-language`、`simulation`、`desktop-app`、`self-hosted`、`webusb`、`chengdu`、`chinese`、`developer`、`mit-license`
 
-> **章节结构的显式裁剪**：本仓库是 GitHub Profile 仓库，不含代码、不含依赖、不产出制品，按 [Gitrule-skill《README分类适配指南》](https://github.com/ntars/Gitrule-skill/blob/main/locales/zh-CN/README分类适配指南.md) 第 6 节「资源合集」类型处理：**不套用 20 章项目首页结构**（无安装、无快速开始、无配置、无 API、无性能、无兼容性矩阵可写）。本页保留的是该类型要求的「目录分类与导航」与「贡献指南入口」，其余交付物（LICENSE / NOTICE / CONTRIBUTING / SECURITY / CODE_OF_CONDUCT）齐备。这是显式裁剪，不是遗漏。
+> **章节结构的显式裁剪**：本仓库是 GitHub Profile 仓库，不含代码、不含依赖、不产出制品，按《README 分类适配指南》第 6 节「资源合集」类型处理：**不套用 20 章项目首页结构**（无安装、无快速开始、无配置、无 API、无性能、无兼容性矩阵可写）。本页保留的是该类型要求的「目录分类与导航」与「贡献指南入口」，其余交付物（LICENSE / NOTICE / CONTRIBUTING / SECURITY / CODE_OF_CONDUCT）齐备。这是显式裁剪，不是遗漏。
 
 | | |
 | --- | --- |
 | 中文名 | 白玖玄 |
 | 英文名 | ntars |
 | 身份 | 独立开发者 · 星玖工作室 Ntarstudio |
-| 在做什么 | 桌面 AI 陪伴体、中文编程语言、中华术数文献与历法推算 |
+| 在做什么 | 桌面 AI 陪伴体、中文编程语言、中华术数文献与历法推算、AI 代码能力检验 |
 | 常驻 | 中国成都 |
 | 官网 | <https://www.ntars.cn/> |
 | 邮箱 | <ntars@qq.com> · <ntarsx@163.com> |
@@ -35,7 +35,15 @@
 | **[行简 Serica](https://github.com/ntars/Serica)** | 全中文通用编程语言，同时是多源编译枢纽：三层 IR 发射到 LLVM IR、Rust、C 与 Go 四类目标，词表封版 115 条目，M9 自举三判据达标 | Go（种子）· 三层 IR · 四目标发射 | `1.0.0`（M9） | MIT | [仓库](https://github.com/ntars/Serica) |
 | **[玄玖灵犀 Xael](https://github.com/ntars/Xael)** | 中国传统历法与术数文献的可视化工具：22 项功能本机从零推算，不查表、不联网 | JavaScript（零依赖） | 1.1.0 已上线 | MIT | [x.ntars.cn](https://x.ntars.cn/) |
 
-**三个项目 + 本主页仓库 = 四个 GitHub 仓库。** 官网首页的三张卡片、本页与各项目 README 三处清单口径一致，任一处变更都会同步其余两处；新增项目按拉丁字母插入对应位置，不追加到表尾。
+**三个重点项目 + Solar-System、Webroit、Apex 与本主页仓库 = 七个 GitHub 仓库。** 官网首页的六张作品卡片、本页与各项目 README 三处清单口径一致，任一处变更都会同步其余两处；新增项目按拉丁字母插入对应位置，不追加到表尾。
+
+其余公开仓库：
+
+| 项目 | 是什么 | 技术 | 状态 | 许可 | 入口 |
+| --- | --- | --- | --- | --- | --- |
+| **[Solar-System](https://github.com/ntars/Solar-System)** | 以真实天体数据检验 AI 代码能力的太阳系可视化工程，非天文查阅工具 | Three.js · WebGL · Vite | `1.7.1` | MIT | [演示站](https://ntars.github.io/Solar-System/) |
+| **[Webroit](https://github.com/ntars/Webroit)** | 在浏览器里直接对 Android 设备执行 ADB 操作的玩机工具箱，零后端 | TypeScript · WebUSB · PWA | `1.0.0` | MIT | [adb.ntars.cn](https://adb.ntars.cn/) |
+| **[Apex](https://github.com/ntars/Apex)** | 星玖工作室官网首页：桌面式界面与项目总索引 | HTML · CSS · TypeScript | `2.0` 在线 | MIT | [www.ntars.cn](https://www.ntars.cn/) |
 
 **状态口径严格区分**：已上线、内测、可用、可构建 MVP、早期开发、骨架阶段、研究原型、设计阶段八种状态不混用，不把规划说成已实现。
 
@@ -54,7 +62,7 @@
 
 - 官网顶部与页脚均指向本仓库与本页；
 - 本页的「官网」字段指向 <https://www.ntars.cn/>，项目卡片指向各项目独立站点；
-- 两个已上线项目各有独立官网（`ai.ntars.cn`、`x.ntars.cn`），本页与 Apex 均直连该地址，不重复建设内容。
+- 两个已上线项目各有独立官网（`ai.ntars.cn`、`x.ntars.cn`），Solar-System 有 GitHub Pages 演示站，本页与 Apex 均直连该地址，不重复建设内容。
 
 **口径一致的三条纪律**：
 
@@ -86,17 +94,15 @@ Xael 内核纯 JavaScript，不引入任何 npm 包；Ondra 把插件边界写�
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Sass](https://img.shields.io/badge/Sass-CC6699?style=flat-square&logo=sass&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Tauri](https://img.shields.io/badge/Tauri-24C8DB?style=flat-square&logo=tauri&logoColor=white)
 
 ![macOS](https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![微信小程序](https://img.shields.io/badge/微信小程序-07C160?style=flat-square&logo=wechat&logoColor=white)
 
 ---
 

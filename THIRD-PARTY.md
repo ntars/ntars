@@ -12,7 +12,7 @@
 | 类别 | 内容 | 权利状态 |
 |---|---|---|
 | 原创文字 | 全部 Markdown 正文、表格、项目描述 | 星玖工作室 Ntarstudio，MIT |
-| 项目名称 | Amphoreus、Apex、Chiubay、Desop、Flutter-IDE、NovaKit、Ondra、Relax、Serica、TapMC、Taycho-OS、Wacmin、Webroit、Xael | 本项目自有命名，名称本身不受版权保护 |
+| 项目名称 | Apex、ntars、Ondra、Serica、Solar-System、Webroit、Xael | 本项目自有命名，名称本身不受版权保护 |
 | 平台徽章 | shields.io 动态徽章图片 | 由 shields.io 按其条款提供，本仓库仅以 URL 引用，不分发其代码 |
 | 站外链接 | 各项目站点、GitHub、社交平台 | 内容与权利归各自所有者 |
 
@@ -22,8 +22,7 @@
 
 ## 3. 商标与引用声明
 
-- 本仓库在介绍各项目时提及《崩坏：星穹铁道》（miHoYo）等第三方作品名称，**仅用于说明项目性质与来源**，不构成对该作品的任何权利主张，也不表示与原权利人有任何关联、赞助或背书关系。
-- 各项目 README 中出现的技术名称（Rust、Flutter、Tauri、NumPy、LLVM 等）为其各自所有者的商标或注册商标，本项目仅作事实性说明使用。
+- 各项目 README 中出现的技术名称（Go、Flutter、Dart、Three.js、WebUSB 等）为其各自所有者的商标或注册商标，本项目仅作事实性说明使用。
 - 本仓库不包含上述任何第三方作品的源代码、美术素材、音频或其他受版权保护的资源。
 
 ## 4. 许可边界
