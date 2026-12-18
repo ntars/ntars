@@ -10,7 +10,7 @@ Independent developer, founder of Ntarstudio. Building software that is local-fi
 
 **Topics** (20, English only): `github-profile`, `personal-profile`, `profile-readme`, `about-me`, `self-introduction`, `personal-statement`, `indie-developer`, `developer`, `founder`, `ntars`, `bai-jiuxuan`, `ntarstudio`, `open-source`, `local-first`, `privacy-first`, `chinese-developer`, `chengdu`, `portfolio`, `mit-license`, `readme`
 
-> **Explicit section-scope trimming**: this is a GitHub profile repository — no code, no dependencies, no build artefacts. Per section 6 ("resource collection") of the README category adaptation guide, the 20-chapter project README structure **does not apply** (there is no install, quick start, configuration, API, performance or compatibility matrix to document). What this page keeps is what that type requires: a categorised directory with navigation, and pointers to the contribution guide. All other deliverables (LICENSE / NOTICE / CONTRIBUTING / SECURITY / CODE_OF_CONDUCT) are present. This is a declared trim, not an omission.
+> **Explicit section-scope trimming**: this is a GitHub profile repository — no code, no dependencies, no build artefacts. Per section 6 ("resource collection") of the README category adaptation guide, the 20-chapter project README structure **does not apply** (there is no install, quick start, configuration, API, performance or compatibility matrix to document). What this page keeps is what that type requires: a categorised directory with navigation, and pointers to the contribution guide. All other deliverables (LICENSE / CONTRIBUTING / SECURITY / CODE_OF_CONDUCT / THIRD-PARTY.md) are present. This is a declared trim, not an omission.
 
 | | |
 | --- | --- |
@@ -31,10 +31,11 @@ Three featured projects, sorted by Latin name in a single A–Z order rather tha
 
 | Project | What it is | Stack | Status | License | Entry |
 | --- | --- | --- | --- | --- | --- |
-| **[Ondra](https://github.com/ntars/ondra)** | Lets the AI become anyone you want to see: long-term companionship with accumulated emotion, memory and context, all data staying on your machine | Flutter · Cordis 4.1.0 · dsh | Stable `1.0.3` (tag `1.0.3`) | MIT | [ai.ntars.cn](https://ai.ntars.cn/) |
+| **[Ondra](https://github.com/ntars/ondra)** | Lets the AI become anyone you want to see: long-term companionship with accumulated emotion, memory and context, all data staying on your machine | Flutter · Cordis 4.1.0 · dsh | Stable `1.0.6` (tag `1.0.6`) | MIT | [ai.ntars.cn](https://ai.ntars.cn/) |
 | **[Serica](https://github.com/ntars/serica)** | A Chinese-first general-purpose language and multi-source compilation hub: a three-layer IR emitting to LLVM IR, Rust, C and Go; a frozen 115-entry vocabulary; all three self-hosting criteria met at M9 | Go (seed) · three-layer IR · four targets | `1.0.0` (M9) | MIT | [repository](https://github.com/ntars/serica) |
-| **[Xael](https://github.com/ntars/xael)** | Traditional Chinese calendrics and mantic literature as a visual tool: 22 functions computed from scratch locally, no lookup tables, no network | JavaScript (zero dependencies) | 1.1.0 released | MIT | [x.ntars.cn](https://x.ntars.cn/) |
-**Three featured projects plus SkySpan, Ntarstudio and this profile repository make six GitHub repositories. Six project cards on the official site.** The three lists (site cards, this page, each project README) stay identical; a change in one is reflected in the others.
+| **[Xael](https://github.com/ntars/xael)** | Traditional Chinese calendrics and mantic literature as a visual tool: 33 runnable algorithms (19 substantive) computed from scratch locally, no lookup tables, no network | JavaScript (zero dependencies) | 1.1.0 released | MIT | [x.ntars.cn](https://x.ntars.cn/) |
+
+**Three featured projects plus SkySpan, Ntarstudio and this profile repository make six GitHub repositories. Three project cards on the official site.** The three lists (site cards, this page, each project README) stay identical; a change in one is reflected in the others.
 
 Other public repositories:
 
@@ -63,7 +64,7 @@ This page and the official site share one project list, with a division of labou
 **Three rules that keep the wording identical**:
 
 1. **Planned projects still get a card, with the status stated** — the card says "Planned", so a visitor knows before clicking that there is nothing to download; hiding it invites the opposite reading;
-2. **A status change is updated in three places at once** — this page, Ntarstudio's `PROJECTS` array and the project's own README;
+2. **A status change is updated in three places at once** — this page, Ntarstudio's `taycho/src/content/projects.ts` project list and the project's own README;
 3. **A retired project never reappears in any form** — not on this page, not on the site, not in keywords or structured data.
 
 ---
@@ -78,8 +79,8 @@ Ondra has no accounts, no community, no share button, no telemetry. Xael runs ev
 **2. Compute it, do not look it up.**
 Xael derives the lunar calendar from astronomical series — solar longitude and true new moons — instead of shipping an almanac table, because tables are wrong on boundary days. The value of a tool is being able to point at where a result went wrong.
 
-**3. Zero frameworks, zero build steps, zero runtime dependencies.**
-Xael's core is plain JavaScript with no npm packages; Ondra writes plugin boundaries into contracts, and the UI holds no plugin-internal state. Fewer dependencies means a higher chance it still runs three years from now.
+**3. Zero frameworks, zero runtime dependencies.**
+Xael's core is plain JavaScript with no npm packages (Vite only bundles the shell and never enters the core); Ondra writes plugin boundaries into contracts, and the UI holds no plugin-internal state. Fewer dependencies means a higher chance it still runs three years from now.
 
 **4. Write the conventions down. Code and documentation must not disagree.**
 School choices, version semantics, and status wording (site is live ≠ software is installable) all live in files. Anywhere two sources disagree is a defect, not a style difference.

@@ -10,7 +10,7 @@
 
 **话题标签**（20 个，仅英文）：`github-profile`、`personal-profile`、`profile-readme`、`about-me`、`self-introduction`、`personal-statement`、`indie-developer`、`developer`、`founder`、`ntars`、`bai-jiuxuan`、`ntarstudio`、`open-source`、`local-first`、`privacy-first`、`chinese-developer`、`chengdu`、`portfolio`、`mit-license`、`readme`
 
-> **章节结构的显式裁剪**：本仓库是 GitHub Profile 仓库，不含代码、不含依赖、不产出制品，按《README 分类适配指南》第 6 节「资源合集」类型处理：**不套用 20 章项目首页结构**（无安装、无快速开始、无配置、无 API、无性能、无兼容性矩阵可写）。本页保留的是该类型要求的「目录分类与导航」与「贡献指南入口」，其余交付物（LICENSE / NOTICE / CONTRIBUTING / SECURITY / CODE_OF_CONDUCT）齐备。这是显式裁剪，不是遗漏。
+> **章节结构的显式裁剪**：本仓库是 GitHub Profile 仓库，不含代码、不含依赖、不产出制品，按《README 分类适配指南》第 6 节「资源合集」类型处理：**不套用 20 章项目首页结构**（无安装、无快速开始、无配置、无 API、无性能、无兼容性矩阵可写）。本页保留的是该类型要求的「目录分类与导航」与「贡献指南入口」，其余交付物（LICENSE / CONTRIBUTING / SECURITY / CODE_OF_CONDUCT / THIRD-PARTY.md）齐备。这是显式裁剪，不是遗漏。
 
 | | |
 | --- | --- |
@@ -31,11 +31,11 @@
 
 | 项目 | 是什么 | 技术 | 状态 | 许可 | 入口 |
 | --- | --- | --- | --- | --- | --- |
-| **[空谷 Ondra](https://github.com/ntars/ondra)** | 让 AI 变成你想见的任何人：长期陪伴，情绪、记忆与上下文可累积，数据只留本机 | Flutter · Cordis 4.1.0 · dsh | 正式版 `1.0.3`（tag `1.0.3`） | MIT | [ai.ntars.cn](https://ai.ntars.cn/) |
+| **[空谷 Ondra](https://github.com/ntars/ondra)** | 让 AI 变成你想见的任何人：长期陪伴，情绪、记忆与上下文可累积，数据只留本机 | Flutter · Cordis 4.1.0 · dsh | 正式版 `1.0.6`（tag `1.0.6`） | MIT | [ai.ntars.cn](https://ai.ntars.cn/) |
 | **[行简 Serica](https://github.com/ntars/serica)** | 全中文通用编程语言，同时是多源编译枢纽：三层 IR 发射到 LLVM IR、Rust、C 与 Go 四类目标，词表封版 115 条目，M9 自举三判据达标 | Go（种子）· 三层 IR · 四目标发射 | `1.0.0`（M9） | MIT | [仓库](https://github.com/ntars/serica) |
-| **[玄玖灵犀 Xael](https://github.com/ntars/xael)** | 中国传统历法与术数文献的可视化工具：22 项功能本机从零推算，不查表、不联网 | JavaScript（零依赖） | 1.1.0 已上线 | MIT | [x.ntars.cn](https://x.ntars.cn/) |
+| **[玄玖灵犀 Xael](https://github.com/ntars/xael)** | 中国传统历法与术数文献的可视化工具：33 项可运行算法（19 条实质算法）本机从零推算，不查表、不联网 | JavaScript（零依赖） | 1.1.0 已上线 | MIT | [x.ntars.cn](https://x.ntars.cn/) |
 
-**三个重点项目 + SkySpan、Ntarstudio 与本主页仓库 = 六个 GitHub 仓库。** 官网首页的六张作品卡片、本页与各项目 README 三处清单口径一致，任一处变更都会同步其余两处；新增项目按拉丁字母插入对应位置，不追加到表尾。
+**三个重点项目 + SkySpan、Ntarstudio 与本主页仓库 = 六个 GitHub 仓库。** 官网首页的三张作品卡片、本页与各项目 README 三处清单口径一致，任一处变更都会同步其余两处；新增项目按拉丁字母插入对应位置，不追加到表尾。
 
 其余公开仓库：
 
@@ -66,7 +66,7 @@
 **口径一致的三条纪律**：
 
 1. **未发布项目也进官网卡片，但必须标注状态**——卡片上写明「骨架阶段」「设计阶段」等，访客点进去前就知道没有可下载内容；藏着不展示反而更容易被误读为「已经能做」；
-2. **状态变化三处同改**——项目上线、下线或换域名时，本页、Ntarstudio 的 `PROJECTS` 数组、项目自身的 README 必须同时更新；
+2. **状态变化三处同改**——项目上线、下线或换域名时，本页、Ntarstudio 的 `taycho/src/content/projects.ts` 项目清单、项目自身的 README 必须同时更新；
 3. **已下线项目不得以任何形式回流**——不出现在本页、官网页面、关键词或结构化数据里。
 
 ---
@@ -81,8 +81,8 @@ Ondra 没有账号、没有社区、没有分享按钮、没有遥测；Xael 离
 **二、不查表，能算的就算一遍。**
 Xael 的农历靠天文级数实时求太阳黄经与日月合朔，不依赖历表——查表法在边界日必错。工具类软件的价值在于出错时能被指出错在哪，而不是给一个无从复核的答案。
 
-**三、零框架、零构建、零运行时依赖。**
-Xael 内核纯 JavaScript，不引入任何 npm 包；Ondra 把插件边界写进契约，界面不持有插件内部状态。依赖越少，三年后还能跑的概率越高。
+**三、零框架、零运行时依赖。**
+Xael 内核纯 JavaScript，不引入任何 npm 包（Vite 只用于打包外壳，不进入内核）；Ondra 把插件边界写进契约，界面不持有插件内部状态。依赖越少，三年后还能跑的概率越高。
 
 **四、口径写进文档，代码与文档不允许各说一套。**
 流派选择、版本语义、状态口径（官网在跑 ≠ 软件能装）都落成文件。凡是两处说法不一致，就是缺陷，不是风格差异。
